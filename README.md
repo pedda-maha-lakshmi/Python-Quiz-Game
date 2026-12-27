@@ -32,5 +32,9 @@ python quiz.py
 ## Project Status
 Completed – My First Python Project!
 
+## Output
+
+![Python Quiz Game Output](quiz-output.png)
+
 ## Author
 Pedda Maha Lakshmi
